@@ -1,0 +1,181 @@
+{
+  "target": "yield_t_ha",
+  "split": {
+    "train": "1997-2018",
+    "test": "2019-2022",
+    "split_year": 2019
+  },
+  "features": [
+    "log_area",
+    "rain_season_mm",
+    "rain_monsoon_mm",
+    "rainy_days",
+    "dry_spell_days",
+    "rain_heavy_days",
+    "rain_m6",
+    "rain_m7",
+    "rain_m8",
+    "rain_m9",
+    "rain_m10",
+    "tmax_max",
+    "tmin_min",
+    "tmean",
+    "heat_days_35",
+    "year_index",
+    "yield_lag1",
+    "yield_lag2",
+    "yield_lag3",
+    "yield_roll3",
+    "yield_hist_mean",
+    "district_crop_mean",
+    "area_change_pct",
+    "district",
+    "crop",
+    "season"
+  ],
+  "metrics": {
+    "weather_only__baseline_mean": {
+      "rmse": 0.904,
+      "mape": 33.0,
+      "r2": 0.123,
+      "n": 148
+    },
+    "weather_only__linear": {
+      "rmse": 0.76,
+      "mape": 29.0,
+      "r2": 0.381,
+      "n": 148
+    },
+    "weather_only__rf": {
+      "rmse": 0.814,
+      "mape": 30.2,
+      "r2": 0.29,
+      "n": 148
+    },
+    "weather_only__gbm": {
+      "rmse": 0.843,
+      "mape": 30.6,
+      "r2": 0.237,
+      "n": 148
+    },
+    "weather_plus_history__baseline_mean": {
+      "rmse": 0.884,
+      "mape": 32.6,
+      "r2": 0.162,
+      "n": 148
+    },
+    "weather_plus_history__linear": {
+      "rmse": 0.68,
+      "mape": 26.7,
+      "r2": 0.504,
+      "n": 148
+    },
+    "weather_plus_history__rf": {
+      "rmse": 0.712,
+      "mape": 26.2,
+      "r2": 0.456,
+      "n": 148
+    },
+    "weather_plus_history__gbm": {
+      "rmse": 0.776,
+      "mape": 27.8,
+      "r2": 0.355,
+      "n": 148
+    }
+  },
+  "per_crop": [
+    {
+      "crop": "Groundnut",
+      "rmse": 0.478,
+      "mape": 21.7,
+      "r2": 0.22,
+      "n": 46
+    },
+    {
+      "crop": "Maize",
+      "rmse": 0.81,
+      "mape": 36.2,
+      "r2": 0.024,
+      "n": 39
+    },
+    {
+      "crop": "Rice",
+      "rmse": 0.717,
+      "mape": 24.4,
+      "r2": 0.418,
+      "n": 63
+    }
+  ],
+  "unseen_district": [
+    {
+      "held_out_district": "Balasore",
+      "rmse": 0.641,
+      "mape": 70.6,
+      "r2": 0.532,
+      "n": 75
+    },
+    {
+      "held_out_district": "Bargarh",
+      "rmse": 0.575,
+      "mape": 33.6,
+      "r2": 0.662,
+      "n": 137
+    },
+    {
+      "held_out_district": "Cuttack",
+      "rmse": 0.603,
+      "mape": 25.7,
+      "r2": 0.542,
+      "n": 131
+    },
+    {
+      "held_out_district": "Ganjam",
+      "rmse": 0.651,
+      "mape": 30.2,
+      "r2": 0.082,
+      "n": 141
+    },
+    {
+      "held_out_district": "Khordha",
+      "rmse": 0.884,
+      "mape": 38.6,
+      "r2": 0.225,
+      "n": 98
+    },
+    {
+      "held_out_district": "Sambalpur",
+      "rmse": 0.535,
+      "mape": 40.5,
+      "r2": 0.751,
+      "n": 128
+    }
+  ],
+  "best_model": "linear",
+  "best_model_label": "linear (weather + yield history features)",
+  "train_rows": 782,
+  "test_rows": 148,
+  "data_years": [
+    1997,
+    2022
+  ],
+  "districts": [
+    "Balasore",
+    "Bargarh",
+    "Cuttack",
+    "Ganjam",
+    "Khordha",
+    "Sambalpur"
+  ],
+  "crops": [
+    "Groundnut",
+    "Maize",
+    "Rice"
+  ],
+  "seasons": [
+    "Autumn",
+    "Kharif",
+    "Rabi",
+    "Summer",
+    "Winter"
+  ]
+}

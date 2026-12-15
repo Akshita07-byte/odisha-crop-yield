@@ -1,0 +1,77 @@
+{
+  "metrics": {
+    "weather_only__linear": {
+      "rmse": 0.76,
+      "mape": 29.0,
+      "r2": 0.381,
+      "n": 148
+    },
+    "weather_only__rf": {
+      "rmse": 0.814,
+      "mape": 30.2,
+      "r2": 0.29,
+      "n": 148
+    },
+    "weather_only__gbm": {
+      "rmse": 0.843,
+      "mape": 30.6,
+      "r2": 0.237,
+      "n": 148
+    },
+    "weather_plus_history__linear": {
+      "rmse": 0.68,
+      "mape": 26.7,
+      "r2": 0.504,
+      "n": 148
+    },
+    "weather_plus_history__rf": {
+      "rmse": 0.712,
+      "mape": 26.2,
+      "r2": 0.456,
+      "n": 148
+    },
+    "weather_plus_history__gbm": {
+      "rmse": 0.776,
+      "mape": 27.8,
+      "r2": 0.355,
+      "n": 148
+    }
+  },
+  "features": [
+    "log_area",
+    "rain_season_mm",
+    "rain_monsoon_mm",
+    "rainy_days",
+    "dry_spell_days",
+    "rain_heavy_days",
+    "rain_m6",
+    "rain_m7",
+    "rain_m8",
+    "rain_m9",
+    "rain_m10",
+    "tmax_max",
+    "tmin_min",
+    "tmean",
+    "heat_days_35",
+    "year_index",
+    "yield_lag1",
+    "yield_lag2",
+    "yield_lag3",
+    "yield_roll3",
+    "yield_hist_mean",
+    "district_crop_mean",
+    "area_change_pct",
+    "district",
+    "crop",
+    "season"
+  ],
+  "best_model": "linear",
+  "best_model_label": "linear (weather + yield history features)",
+  "best_kind": "linear",
+  "best_metrics": {
+    "rmse": 0.68,
+    "mape": 26.7,
+    "r2": 0.504,
+    "n": 148
+  }
+}

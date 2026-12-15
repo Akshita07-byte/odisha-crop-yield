@@ -1,0 +1,9 @@
+feature_set,model,rmse,mape,r2,n
+weather_only,baseline_mean,0.904,33.0,0.123,148
+weather_only,linear,0.76,29.0,0.381,148
+weather_only,rf,0.814,30.2,0.29,148
+weather_only,gbm,0.843,30.6,0.237,148
+weather_plus_history,baseline_mean,0.884,32.6,0.162,148
+weather_plus_history,linear,0.68,26.7,0.504,148
+weather_plus_history,rf,0.712,26.2,0.456,148
+weather_plus_history,gbm,0.776,27.8,0.355,148

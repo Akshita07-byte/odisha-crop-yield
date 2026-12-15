@@ -4,7 +4,7 @@ A Streamlit app that estimates district-level crop yield (tonnes per hectare) fo
 
 Pick a district, crop, season and year, and the app shows the predicted yield with the model's typical error, the last twelve years of actual yield for that district-crop-season, the weather that season, and a predicted-vs-actual table for the test years.
 
-**Live app:** _link goes here once deployed on Streamlit Community Cloud_
+**Live app:** https://odisha-crop-yield.streamlit.app/
 
 ## What it does
 

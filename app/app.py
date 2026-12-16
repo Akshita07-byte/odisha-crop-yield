@@ -371,7 +371,8 @@ def main():
                       help='Average percentage error test saalon me.')
             m3.metric('Test R2', f'{r2}', border=True,
                       help='1.0 matlab perfect, 0 matlab sirf average jitna.')
-            st.dataframe(table, hide_index=True, width='stretch', height=240)
+            st.dataframe(table, hide_index=True, width='stretch',
+                         height=min(420, 36 * (len(table) + 1) + 4))
             st.markdown(
                 f'<div class="section-note">Poore test set pe: RMSE {rmse} t/ha, MAPE {mape}%, '
                 f'R2 {r2}. Naive mean baseline ka RMSE {base_rmse} tha - model usse behtar hai, '
